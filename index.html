@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mariah Acessórios</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", Arial, sans-serif;
+      background-color: #f7f3ef;
+      color: #1a1a1a;
+    }
+    .hero {
+      text-align: center;
+      background-color: #fff;
+      padding-bottom: 20px;
+    }
+    .hero img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .hero .buttons {
+      margin-top: 15px;
+    }
+    .hero .regulamento {
+      background-color: #bfa055;
+      color: #fff;
+      border: none;
+      padding: 12px 25px;
+      margin: 5px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .hero .regulamento:hover { background-color: #a98b43; }
+    .slogan {
+      margin-top: 20px;
+      font-weight: 500;
+      font-size: 20px;
+      color: #333;
+      padding: 0 10px;
+    }
+
+    nav {
+      background-color: #1a1a1a;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+      padding: 10px 0;
+    }
+    nav li { margin: 0 15px; }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    nav a:hover { color: #bfa055; }
+
+    main {
+      padding: 40px 15px;
+      max-width: 900px;
+      margin: auto;
+    }
+    section { margin-bottom: 60px; }
+    h2 { text-align: center; color: #1a1a1a; }
+    p { text-align: center; margin-bottom: 20px; color: #444; }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    form input, form textarea, form button {
+      width: 90%;
+      max-width: 500px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+    form textarea { height: 100px; resize: vertical; }
+    form button {
+      background-color: #bfa055;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+    form button:hover { background-color: #a98b43; }
+
+    .popup {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0; top: 0;
+      width: 100%; height: 100%;
+      overflow: auto;
+      background-color: rgba(0, 0, 0, 0.5);
+    }
+    .popup-content {
+      background-color: #fff;
+      margin: 10% auto;
+      padding: 30px;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 600px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+      overflow-y: auto;
+      max-height: 70vh;
+    }
+    .close {
+      color: #333;
+      float: right;
+      font-size: 24px;
+      cursor: pointer;
+    }
+    .close:hover { color: #a98b43; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #1a1a1a;
+      color: #fff;
+      font-size: 14px;
+    }
+    @media (max-width: 600px) {
+      .hero .regulamento { width: 80%; }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="hero">
+    <img src="EM CADA DETALHE, UMA EXPRESSÃO DE QUEM VOCÊ É..png" alt="Mariah Acessórios">
+    <div class="buttons">
+      <button class="regulamento" onclick="abrirRegulamento('experience')">Regulamento Mariah Experience</button>
+      <button class="regulamento" onclick="abrirRegulamento('ensaio')">Regulamento Ensaio Mariah</button>
+    </div>
+    <h1 class="slogan">Mariah Acessórios – Em cada detalhe, uma expressão de quem você é.</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#regulamento">Regulamento de Campanha</a></li>
+      <li><a href="#descubra">Descubra seu Detalhe Mariah</a></li>
+      <li><a href="#experience">Cadastro Mariah Experience</a></li>
+      <li><a href="#ensaio">Concurso Ensaio Mariah</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="regulamento">
+      <h2>Regulamento de Campanha</h2>
+      <p>Confira acima os regulamentos completos da campanha Mariah Experience e Ensaio Mariah.</p>
+    </section>
+
+    <section id="descubra">
+      <h2>Descubra qual o seu Detalhe Mariah</h2>
+      <p>Receba descontos exclusivos em peças que combinam com o seu estilo!</p>
+      <form id="form-descubra" action="https://formsubmit.co/mariahacessorios8@gmail.com" method="POST">
+        <input type="text" name="nome" placeholder="Nome completo" required>
+        <input type="email" name="email" placeholder="E-mail" required>
+        <input type="tel" name="telefone" placeholder="Telefone" required>
+        <button type="submit">Começar Quiz</button>
+      </form>
+    </section>
+
+    <section id="experience">
+      <h2>Cadastro para concorrer à Mariah Experience</h2>
+      <form action="https://formsubmit.co/mariahacessorios8@gmail.com" method="POST">
+        <input type="text" name="nome" placeholder="Nome completo" required>
+        <input type="email" name="email" placeholder="E-mail" required>
+        <input type="tel" name="telefone" placeholder="Telefone celular" required>
+        <input type="text" name="data" placeholder="Dia que foi à loja" required>
+        <input type="text" name="consultora" placeholder="Nome da consultora" required>
+        <textarea name="produtos" placeholder="Produtos comprados e número recebido" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <section id="ensaio">
+      <h2>Cadastro para o Concurso Ensaio Mariah</h2>
+      <form action="https://formsubmit.co/mariahacessorios8@gmail.com" method="POST">
+        <input type="text" name="nome" placeholder="Nome completo" required>
+        <input type="email" name="email" placeholder="E-mail" required>
+        <input type="tel" name="telefone" placeholder="Telefone celular" required>
+        <input type="url" name="link" placeholder="Coloque o link da foto que você postou aqui" required>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <div id="popup-experience" class="popup">
+    <div class="popup-content">
+      <span class="close" onclick="fecharRegulamento('experience')">&times;</span>
+      <h2>Regulamento Mariah Experience</h2>
+      <p>Participação aberta a clientes que realizarem compras nas lojas Mariah Acessórios dentro do período vigente. Cada compra dá direito a um número para concorrer à experiência exclusiva. Guarde seu comprovante de compra e número de participação. O sorteio será realizado conforme regras de transparência e comunicado nos canais oficiais da marca.</p>
+    </div>
+  </div>
+
+  <div id="popup-ensaio" class="popup">
+    <div class="popup-content">
+      <span class="close" onclick="fecharRegulamento('ensaio')">&times;</span>
+      <h2>Regulamento Ensaio Mariah</h2>
+      <p>Podem participar clientes que publicarem uma foto usando acessórios Mariah com a hashtag oficial da campanha. É necessário preencher o cadastro e informar o link da publicação. As fotos serão avaliadas por uma comissão interna e as vencedoras participarão de um ensaio exclusivo promovido pela marca.</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© Mariah Acessórios 2025 – Todos os direitos reservados</p>
+  </footer>
+
+  <script>
+    function abrirRegulamento(tipo) {
+      document.getElementById(`popup-${tipo}`).style.display = "block";
+    }
+    function fecharRegulamento(tipo) {
+      document.getElementById(`popup-${tipo}`).style.display = "none";
+    }
+    window.onclick = function(event) {
+      const popups = document.querySelectorAll(".popup");
+      popups.forEach(popup => {
+        if (event.target === popup) popup.style.display = "none";
+      });
+    };
+    document.addEventListener("DOMContentLoaded", () => {
+      const formDescubra = document.getElementById("form-descubra");
+      if (formDescubra) {
+        formDescubra.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const form = e.target;
+          const data = new FormData(form);
+          fetch(form.action, {
+            method: form.method,
+            body: data,
+            headers: { 'Accept': 'application/json' }
+          });
+          window.open("https://pt.quizur.com/quiz/descubra-qual-o-seu-detalhe-mariah-1ravZ", "_blank");
+          alert("Cadastro enviado com sucesso! Agora você será redirecionado ao quiz ✨");
+          form.reset();
+        });
+      }
+    });
+  </script>
+</body>
+</html>
